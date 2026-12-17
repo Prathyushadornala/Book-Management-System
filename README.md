@@ -37,6 +37,7 @@ A web-based Book Management System developed using Java, JSP, Servlets, JDBC, an
 - Server-side authorization checks
 
 ## Project Structure
+```text
 BookManagementSystem/
 ├── src/
 │   └── main/
@@ -71,7 +72,7 @@ BookManagementSystem/
 ├── .gitignore
 ├── .classpath
 └── .project
-
+```
 ##Database Setup
 Create a MySQL database:
 
