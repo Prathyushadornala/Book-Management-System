@@ -1,0 +1,13 @@
+
+# Eclipse generated files
+.settings/
+build/
+.metadata/
+
+# Java compiled files
+*.class
+
+# Local configuration and secrets
+.env
+.env.*
+application-local.properties
